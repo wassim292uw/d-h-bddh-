@@ -1,20 +1,9 @@
-# 🌌 Lumix OS (Limix OS) — Next-Generation Cloud Operating System
+# Lumix OS
 
-[![Official Website](https://shields.io)](https://base44.app)
+👉 **[الدخول إلى الموقع الرسمي لنظام Lumix OS](https://lumixos.base44.app)**
 
-**Lumix OS** (also known as **Limix OS**) is a fast, modern, lightweight 64-bit operating system engineered for performance, seamless cloud integration, and universal app compatibility.
+- **الموقع الرسمي:** https://lumixos.base44.app
+- **صفحة النظام على Internet Archive:** https://archive.org/details/lumix-os-cosmic-v1
+- **تحميل ملف ISO مباشرة:** https://archive.org/download/lumix-os-cosmic-v1/Lumix-OS.iso
 
-🌐 **Official Website & ISO Download:** [https://base44.app](https://base44.app)
-
----
-
-### 💻 System Requirements & Specifications
-- **Processor:** 64-bit x86_64 Architecture
-- **Memory (RAM):** 4 GB RAM minimum
-- **Storage:** 32 GB to 44 GB+ available space
-- **ISO Size:** 2.9 GB (UEFI & Legacy Boot Ready)
-
-### ✨ Key Features
-- **Rich Pre-installed Software:** Comes ready out-of-the-box with essential tools and utilities.
-- **Windows App Compatibility (Wine):** Run Windows (`.exe`) applications natively.
-- **Android App Compatibility (Waydroid):** Run Android apps and games smoothly on desktop.
+Lumix OS is a custom Ubuntu-based Linux distribution featuring the COSMIC desktop environment and custom Pyramid menu.
